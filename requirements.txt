@@ -1,0 +1,8 @@
+pymupdf
+sentence-transformers
+numpy
+anthropic
+streamlit
+pandas
+python-docx
+python-telegram-bot
