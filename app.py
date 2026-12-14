@@ -4,7 +4,8 @@ from answer import ask
 from feedback_log import log_answer, log_rating, new_id
 
 st.set_page_config(page_title="Помощник ЧСИ", page_icon="⚖️")
-
+from auth import require_login
+require_login()
 st.title("⚖️ Помощник ЧСИ")
 st.caption(
     "Отвечает только по Закону РК «Об исполнительном производстве и статусе "
