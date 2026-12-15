@@ -25,6 +25,12 @@ def remaining(last_day):
 
 
 st.set_page_config(page_title="Калькулятор сроков", page_icon="🗓️")
+from pathlib import Path
+
+css_file = Path("style.css")
+if css_file.exists():
+    st.markdown(f"<style>{css_file.read_text(encoding='utf-8')}</style>", unsafe_allow_html=True)
+
 from auth import require_login
 require_login()
 st.title("Калькулятор сроков")
