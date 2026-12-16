@@ -6,7 +6,6 @@ import streamlit as st
 from arrest_doc import (blocks_to_text, build_blocks, build_docx,
                         check_required)
 
-st.set_page_config(page_title="Постановление об аресте", page_icon="📄")
 from pathlib import Path
 
 css_file = Path("style.css")
